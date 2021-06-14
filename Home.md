@@ -1,0 +1,3 @@
+## O que é o leggo-geral?
+
+No Parlametria, os dados utilizados são gerados e processados em diferentes repositórios, escritos em diversas linguagens e configurações próprias de acordo com cada contexto (proposições, pressão, tweets, etc.). O leggo-geral é o módulo responsável pela execução de todo o pipeline do processamento desses dados em produção e também pela orquestração dos serviços para o ambiente de desenvolvimento. Estes submódulos serão detalhados nas páginas seguintes.
