@@ -12,5 +12,4 @@ A seguir é possível visualizar a arquitetura do leggo-geral usando os diagrama
 
 
 **1. Diagrama de contexto**
-
-![image](https://drive.google.com/uc?export=view&id=1PyVSm97EDpdYkeTdXQuaBsDRYEn-GMj_)
+![image](https://drive.google.com/uc?export=view&id=1jYTwVlLjv00E3D299ylDZ3iqbfPIBM6u)
