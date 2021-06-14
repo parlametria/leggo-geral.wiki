@@ -5,6 +5,12 @@ O arquivo responsável pela execução do pipeline dos dados é o `update_leggo_
 - Utiliza o crontab para executar tarefas automaticamente
 - Gera um log com resultado do processamento dos dados
 
-### Diagrama de contexto
+### Arquitetura
+
+A seguir é possível visualizar a arquitetura do leggo-geral usando os diagramas de contexto e de containers do modelo C4.
+
+
+
+**1. Diagrama de contexto**
 
 ![image](https://drive.google.com/uc?export=view&id=1PyVSm97EDpdYkeTdXQuaBsDRYEn-GMj_)
