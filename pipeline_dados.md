@@ -9,7 +9,8 @@ O arquivo responsável pela execução do pipeline dos dados é o `update_leggo_
 
 A seguir é possível visualizar a arquitetura do leggo-geral usando os diagramas de contexto e de containers do modelo C4.
 
-
-
 **1. Diagrama de contexto**
+
 ![image](https://drive.google.com/uc?export=view&id=1jYTwVlLjv00E3D299ylDZ3iqbfPIBM6u)
+
+**2. Diagrama de containers**
