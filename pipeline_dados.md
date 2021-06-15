@@ -2,8 +2,8 @@
 
 O arquivo responsável pela execução do pipeline dos dados é o `update_leggo_data.sh`, um script shell que realiza o build dos containers necessários e realiza a chamada de cada um, dependendo do argumento passado na chamada deste script.
 
-- Utiliza o crontab para executar tarefas automaticamente
-- Gera um log com resultado do processamento dos dados
+- Utiliza o crontab para executar tarefas automaticamente;
+- Gera um log com o resultado do processamento dos dados.
 
 ### Arquitetura
 
