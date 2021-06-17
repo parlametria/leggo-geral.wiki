@@ -11,8 +11,9 @@ A seguir é possível visualizar a arquitetura do leggo-geral usando os diagrama
 
 **1. Diagrama de contexto**
 
-![image](https://drive.google.com/uc?export=view&id=1jYTwVlLjv00E3D299ylDZ3iqbfPIBM6u)
+![](https://github.com/parlametria/leggo-geral/blob/master/wiki/images/1_diagrama_de_contexto.png)
+
 
 **2. Diagrama de containers**
 
-![image](https://drive.google.com/uc?export=view&id=19lmbhxboPoJLKkYEXsU8ZumKttWgLEsb)
+![](https://github.com/parlametria/leggo-geral/blob/master/wiki/images/2_diagrama_de_container_pipeline.png)
