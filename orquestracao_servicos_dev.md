@@ -6,4 +6,4 @@ O leggo-geral também provê que o ambiente de desenvolvimento seja executado co
 
 **1. Diagrama de containers**
 
-![image](https://drive.google.com/uc?export=view&id=12wnVjSHGEyVpdZkizb7et7QLqQBUrbke)
+![](https://github.com/parlametria/leggo-geral/blob/master/wiki/images/3_diagrama_de_container_compose.png)
